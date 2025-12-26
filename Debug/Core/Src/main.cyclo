@@ -1,0 +1,6 @@
+../Core/Src/main.c:39:5:main	4
+../Core/Src/main.c:87:6:HAL_UART_RxCpltCallback	3
+../Core/Src/main.c:102:13:MX_GPIO_Init	1
+../Core/Src/main.c:122:13:MX_USART1_UART_Init	1
+../Core/Src/main.c:136:6:SystemClock_Config	1
+../Core/Src/main.c:160:6:Error_Handler	1
